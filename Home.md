@@ -1,0 +1,1 @@
+1：ceph-exporter配置文件，可以使用configmap挂载到ceph-exporter 内
